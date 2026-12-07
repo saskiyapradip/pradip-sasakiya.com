@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pradip-sasakiyacom.vercel.app/sitemap.xml
