@@ -14,6 +14,8 @@ function App() {
   useReveal();
 
   return (
+    <>
+    <PersonSchema />
     <div className="relative min-h-screen bg-ink-950">
       <Nav />
       <main>
@@ -27,6 +29,7 @@ function App() {
       </main>
       <Footer />
     </div>
+    </>
   );
 }
 
