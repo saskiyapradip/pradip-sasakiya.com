@@ -8,6 +8,7 @@ import Expertise from '@/sections/Expertise';
 import Journey from '@/sections/Journey';
 import Architecture from '@/sections/Architecture';
 import Contact from '@/sections/Contact';
+import PersonSchema from "./seo/PersonSchema";
 
 function App() {
   useReveal();
